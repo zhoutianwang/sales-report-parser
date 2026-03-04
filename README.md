@@ -1,4 +1,4 @@
-# TREA Images - 销售报表图片数据提取工具
+# sales-report-parser - 销售报表图片数据提取工具
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
